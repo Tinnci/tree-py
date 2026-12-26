@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27"]
 build-backend = "hatchling.build"
 
 [project]
@@ -7,13 +7,14 @@ name = "tree-py-shiso"
 version = "0.2.0"
 description = "A Python implementation of the tree command for Windows"
 readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
 requires-python = ">=3.8"
 authors = [
   { name = "shiso", email = "shisoratsu@icloud.com" },
 ]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: Microsoft :: Windows",
 ]
 dependencies = []
